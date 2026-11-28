@@ -1,0 +1,22 @@
+ease - transition will start slow, then go fast, and end slow (this is default)
+linear - transition will keep the same speed from start to end
+ease-in - transition will start slow
+ease-out - transition will end slow
+ease-in-out - transition will have a slow start and end
+
+
+
+Transform = Movement
+Transition = Smooth Change
+Animation = Automatic Steps
+
+
+Animation kya hoti hai samjhenge
+@keyframes samjhenge
+animation-name
+animation-duration
+animation-iteration-count
+animation-delay
+animation-timing-function
+animation-direction
+animation-fill-mode

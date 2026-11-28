@@ -1,0 +1,71 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.container{
+  background-color: black;
+  width: 100vw;
+  height: 100vh;
+  
+}
+.boll{
+  margin-left: 20px;
+  background-color: crimson;
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation-name: bounce;
+  animation-duration: 2s;
+  /* animation-delay: 2s; */
+  /* animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate-reverse; */
+  /* transition: 2s; */
+  /* cursor:move; */
+  cursor: pointer;
+  
+}
+.boll:hover{
+  background-color: blue;
+}
+/* @keyframes bounce {
+  0%{
+    transform: translate(0px,0px) ;
+    background-color: crimson;
+  }
+  15%{
+     transform: translate(150px,150px) ;
+     background-color:brown;
+  }
+  30%{
+    transform: translate(300px,0px) ;
+    background-color: cornflowerblue;
+  }
+  45%{
+    transform: translate(450px,150px) ;
+    background-color: bisque;
+  }
+  60%{
+    transform: translate(600px,0px) ;
+    background-color: darkgreen;
+    
+  }
+  75%{
+    transform: translate(750px,150px) ;
+    background-color: darkorchid;
+  }
+  90%{
+    transform: translate(900px,0px) ;
+    background-color: gold;
+  }
+  100%{
+    transform: translate(1050px,150px) ;
+    background-color: hotpink;
+  }
+
+  
+} */
